@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var c;try{c=localStorage.getItem('ya_consent')}catch(e){}var g=c==='granted'?'granted':'denied';gtag('consent','default',{analytics_storage:g,ad_storage:g,ad_user_data:g,ad_personalization:g,functionality_storage:'granted',security_storage:'granted',wait_for_update:500});!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('consent',g==='granted'?'grant':'revoke');})();</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MX9SPPMS');</script>
+<!-- End Google Tag Manager -->
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What is a canonical tag? Fixing duplicate store pages · Yusuf Aslan</title>
+<meta name="description" content="What a canonical tag is, how to add it, and how to fix duplicate pages from filters, variants and URL parameters in an online store, based on Google’s guidance.">
+<link rel="canonical" href="https://yusufaslann.com/en/blog/what-is-a-canonical-tag/">
+<link rel="alternate" hreflang="en" href="https://yusufaslann.com/en/blog/what-is-a-canonical-tag/">
+<link rel="alternate" hreflang="tr" href="https://yusufaslann.com/blog/canonical-etiketi-nedir/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta property="og:type" content="article"><meta property="og:title" content="What is a canonical tag? Fixing duplicate store pages"><meta property="og:description" content="What a canonical tag is, how to add it, and how to fix duplicate pages from filters, variants and URL parameters in an online store, based on Google’s guidance."><meta property="og:url" content="https://yusufaslann.com/en/blog/what-is-a-canonical-tag/"><meta property="og:site_name" content="Yusuf Aslan"><meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="tr_TR"><meta property="og:image" content="https://yusufaslann.com/assets/og/en-what-is-a-canonical-tag.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="What is a canonical tag? Fixing duplicate store pages"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="What is a canonical tag? Fixing duplicate store pages"><meta name="twitter:description" content="What a canonical tag is, how to add it, and how to fix duplicate pages from filters, variants and URL parameters in an online store, based on Google’s guidance."><meta name="twitter:image" content="https://yusufaslann.com/assets/og/en-what-is-a-canonical-tag.jpg">
+<link rel="stylesheet" href="/assets/site.css?v=20261108c">
+<link rel="stylesheet" href="/assets/motion.css">
+<style>.art-body .tbl-wrap{overflow-x:auto;margin:0 0 28px;-webkit-overflow-scrolling:touch}.art-body table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}.art-body th,.art-body td{text-align:left;padding:12px 14px;border-bottom:1px solid color-mix(in oklab,currentColor 18%,transparent);vertical-align:top}.art-body th{color:var(--fg);font-weight:700}.art-body td{color:var(--fg-dim)}.art-body p a:not(.kw),.art-body li a:not(.kw){color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}@media(max-width:480px){.art-body th,.art-body td{padding:10px 8px;font-size:14px}}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What is a canonical tag? Fixing duplicate store pages", "description": "What a canonical tag is, how to add it, and how to fix duplicate pages from filters, variants and URL parameters in an online store, based on Google’s guidance.", "inLanguage": "en", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "mainEntityOfPage": "https://yusufaslann.com/en/blog/what-is-a-canonical-tag/", "author": {"@type": "Person", "name": "Yusuf Aslan", "url": "https://yusufaslann.com/", "sameAs": ["https://www.linkedin.com/in/yusuf-aslan-134075b1/", "https://instagram.com/yusufaslancom"]}, "publisher": {"@type": "Person", "name": "Yusuf Aslan"}, "image": "https://yusufaslann.com/assets/og/en-what-is-a-canonical-tag.jpg"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "What is a canonical tag?", "acceptedAnswer": {"@type": "Answer", "text": "A canonical tag is an HTML tag that tells Google which URL is the main version when the same or very similar content is available at more than one address. It goes in the page head as a link rel=\"canonical\" element."}}, {"@type": "Question", "name": "Is a canonical tag required by Google?", "acceptedAnswer": {"@type": "Answer", "text": "No. Google says none of the canonicalization methods are required, but it encourages using them. If you don’t specify one, Google decides on its own which duplicate to show in Search."}}, {"@type": "Question", "name": "Should I use a canonical tag or a 301 redirect?", "acceptedAnswer": {"@type": "Answer", "text": "Use a 301 redirect when the old URL won’t be used any more. Use a canonical tag for duplicates shoppers still need, such as filter, variant or parameter URLs. Google treats both as strong signals."}}, {"@type": "Question", "name": "Should I block duplicate pages in robots.txt?", "acceptedAnswer": {"@type": "Answer", "text": "Not for canonicalization. Google says not to use robots.txt for that, since blocked URLs can still be indexed without their content. For filter URLs that don’t need to appear in Search, though, robots.txt is the method Google recommends to reduce crawling."}}, {"@type": "Question", "name": "What does “Duplicate, Google chose different canonical than user” mean?", "acceptedAnswer": {"@type": "Answer", "text": "Google selected a different URL as canonical than the one you declared. Check that your internal links, sitemap and canonical tag all point to the same URL; when signals conflict, Google makes its own choice."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://yusufaslann.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://yusufaslann.com/en/#blog"}, {"@type": "ListItem", "position": 3, "name": "What is a canonical tag? Fixing duplicate store pages", "item": "https://yusufaslann.com/en/blog/what-is-a-canonical-tag/"}]}</script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MX9SPPMS"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<div class="ya art-page" lang="en">
+<header class="nav gutter"><div class="nav-inner container"><a href="/en/" class="brand" aria-label="Yusuf Aslan"><span class="brand-mark">YA</span><span class="brand-name"> Yusuf Aslan <span class="brand-sub">Digital Marketing & Advertising</span></span></a><nav class="nav-links" aria-label="Main menu"><a href="/en/#hakkimda">About</a><a href="/en/#yaklasim">Approach</a><a href="/en/#hizmetler">Services</a><a href="/en/#deneyim">Experience</a><a href="/en/#blog">Blog</a><a href="/blog/canonical-etiketi-nedir/" class="nav-lang">TR</a><a href="/basvuru/" class="nav-cta">Apply</a></nav></div></header>
+<main>
+<section class="art-hero gutter seo"><div class="art-wm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M8 10.5h5M10.5 8v5"/></svg></div><div class="container art-wrap">
+<nav class="crumbs" aria-label="breadcrumb"><a href="/en/">Home</a><span>/</span><a href="/en/#blog">Blog</a><span>/</span><span>SEO</span></nav>
+<div class="art-badge seo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M8 10.5h5M10.5 8v5"/></svg></div>
+<span class="post-tag seo">SEO</span>
+<h1 class="art-title">What is a canonical tag? Fixing duplicate store pages</h1>
+<p class="art-meta">By <a href="/en/#hakkimda">Yusuf Aslan</a> · 6 min read · December 2026</p>
+</div></section>
+<article class="art-body gutter"><div class="container art-wrap">
+<p><strong>A canonical tag is the HTML tag that tells Google which URL is the main version when the same or very similar content is reachable at more than one address: <code>&lt;link rel="canonical" href="https://site.com/product/"&gt;</code>. In an online store, filters, sorting, variants and ad tracking parameters create dozens of copies of the same page, and the canonical tag consolidates their signals into one URL. It is a strong hint, not a command: Google makes the final call.</strong> Below I explain when to use it, how to add it, and when a different method works better, based on Google Search Central’s documentation.</p>
+
+<h2>Why do online stores need canonical tags?</h2>
+<p>A product rarely lives at a single URL. The same jacket opens from a category, a sale page, a colour filter, a “sort by price” option and an ad click with tracking parameters. The example in Google’s <a href="https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls" target="_blank" rel="noopener">guide to specifying a canonical URL</a> is exactly this: a tracking parameter such as <code>https://example.com/dresses/cocktail?gclid=ABCD</code> creates a new address even though the content hasn’t changed.</p>
+<p>Google picks one of these copies as the canonical and shows that one in Search. If you don’t state a preference, Google decides entirely on its own; sometimes it picks the filtered or parameter URL, and link and performance signals stay scattered. This hurts most on <a class="kw" href="/en/blog/category-pages-ecommerce-seo/">e-commerce category pages</a>, because that is where filter combinations multiply fastest.</p>
+
+<h2>How do you add a canonical tag?</h2>
+<p>Google lists several ways to indicate the canonical and ranks them by how strongly they influence the choice:</p>
+<div class="tbl-wrap"><table>
+<thead><tr><th>Method</th><th>Strength according to Google</th><th>When to use it</th></tr></thead>
+<tbody>
+<tr><td>301 redirect</td><td>Strong signal</td><td>The old URL won’t be used any more (migration, removed product)</td></tr>
+<tr><td><code>rel="canonical"</code> link tag</td><td>Strong signal</td><td>Duplicate URLs stay open for shoppers (filters, variants, parameters)</td></tr>
+<tr><td><code>rel="canonical"</code> HTTP header</td><td>Same job as the tag</td><td>Non-HTML files such as PDFs</td></tr>
+<tr><td>Sitemap</td><td>Weak signal</td><td>Alongside other methods, to list your canonical URLs</td></tr>
+</tbody></table></div>
+<p>Google says none of these methods are required, but it encourages them. The rules I follow when adding the tag come straight from the documentation:</p>
+<ol>
+<li><strong>Put the tag in the <code>&lt;head&gt;</code>.</strong> A canonical inside the body is ignored.</li>
+<li><strong>Use an absolute URL.</strong> Google shows a relative path like <code>/product/</code> as a bad example; write the full address starting with <code>https://</code>.</li>
+<li><strong>Add a canonical to the canonical page itself.</strong> Google calls this a self-referential canonical and recommends it.</li>
+<li><strong>Pick one method.</strong> Using both the HTML tag and the HTTP header on the same page is, in Google’s words, more error prone.</li>
+<li><strong>Make the HTTPS version canonical.</strong> Google prefers HTTPS over equivalent HTTP pages as canonical.</li>
+</ol>
+<p>Hosted platforms generate most of these tags automatically, but after a theme change I still open the source of a product, category and filter page and check. For Shopify, I cover which settings to look at in my <a class="kw" href="/en/blog/shopify-seo-settings/">Shopify SEO settings guide</a>.</p>
+
+<h2>What are the most common canonical mistakes?</h2>
+<ul>
+<li><strong>Blocking duplicates in robots.txt:</strong> Google says plainly not to use robots.txt for canonicalization; blocked URLs can still be indexed without their content. And Google can’t see a canonical tag on a page it isn’t allowed to crawl.</li>
+<li><strong>Adding noindex to duplicates:</strong> Google doesn’t recommend noindex for steering canonical selection within a site, because it removes the page from Search entirely. The preferred fix is the canonical tag.</li>
+<li><strong>Pointing every product at the home page or a category:</strong> canonical is for pages that are genuinely the same or very similar. Tying different products to one page usually ends with Google ignoring your preference.</li>
+<li><strong>Pointing the canonical at a redirected or 404 URL:</strong> the most common mistake I see after a migration. If you changed platforms, run the checks from my <a class="kw" href="/en/blog/switching-ecommerce-platform-without-losing-seo/">platform migration SEO checklist</a> on your canonicals too.</li>
+</ul>
+
+<h2>Is a canonical tag enough for filter and sort pages?</h2>
+<p>This is the distinction most store owners miss. According to Google’s <a href="https://developers.google.com/crawling/docs/faceted-navigation" target="_blank" rel="noopener">faceted navigation documentation</a>, canonical and nofollow are generally less effective in the long term for managing filter URLs. A canonical may reduce crawl volume over time, but with a filter setup that produces endless combinations Google still spends time crawling them. Google’s recommended order:</p>
+<ol>
+<li><strong>Disallow filters that don’t need to appear in Search in robots.txt</strong>, for example rules for <code>?color=</code> or <code>?sort=</code> parameters.</li>
+<li><strong>Or apply filters with URL fragments (#).</strong> Google Search generally doesn’t use fragments in crawling and indexing.</li>
+<li><strong>Use the standard “&amp;” as the parameter separator.</strong> Commas, semicolons and brackets make parameters hard for crawlers to detect.</li>
+<li><strong>Keep the filter order fixed.</strong> <code>?color=black&amp;size=m</code> and <code>?size=m&amp;color=black</code> shouldn’t be two URLs, and the same filter shouldn’t be addable twice.</li>
+<li><strong>Return a 404 when a filter combination has no results.</strong> Google says not to redirect empty results to a shared “not found” page.</li>
+</ol>
+<p>My practical split: a filter with real search demand (“black leather jacket”) should be its own page with its own title, description and self-referencing canonical. Sorting, price ranges and multi-select combinations should be blocked from crawling. For variants (colour, size), if the content is the same, canonicalize to the main product; if each colour is searched separately and the pages genuinely differ, they can stand alone. <a class="kw" href="/en/blog/structured-data-schema-on-product-pages/">Structured data on product pages</a> also helps Google understand your variants.</p>
+
+<h2>Is Google respecting my canonical, and how do I check?</h2>
+<p>Because the canonical is a hint, don’t call it fixed until you’ve checked. I look in two places:</p>
+<ol>
+<li><strong>URL Inspection:</strong> inspect a URL in Search Console and you see the canonical you declared next to the one Google selected. If they differ, Google is trusting other signals (internal links, redirects, sitemap) more.</li>
+<li><strong>Page indexing report:</strong> three duplicate statuses show up here: “Duplicate without user-selected canonical”, “Duplicate, Google chose different canonical than user” and “Alternate page with proper canonical tag”. According to Google’s <a href="https://support.google.com/webmasters/answer/7440203?hl=en" target="_blank" rel="noopener">report help page</a>, a page marked as duplicate or alternate is usually a good thing: it means Google found the canonical and indexed it.</li>
+</ol>
+<p>The one to watch is the second: if Google picked a different URL than you did, your signals conflict. Internal links, the sitemap and the canonical tag should all point at the same URL. I explain how to fit these reports into a weekly routine in my <a class="kw" href="/en/blog/how-to-use-google-search-console/">Google Search Console guide</a>.</p>
+<p>If you want your store’s technical SEO, category and filter structure reviewed together, take a look at my <a class="kw" href="/en/#hizmetler">SEO and e-commerce consulting services</a>.</p>
+<section class="art-faq" aria-labelledby="sss"><h2 id="sss">Frequently asked questions</h2><details class="faq-item"><summary>What is a canonical tag?</summary><p>A canonical tag is an HTML tag that tells Google which URL is the main version when the same or very similar content is available at more than one address. It goes in the page head as a link rel="canonical" element.</p></details><details class="faq-item"><summary>Is a canonical tag required by Google?</summary><p>No. Google says none of the canonicalization methods are required, but it encourages using them. If you don’t specify one, Google decides on its own which duplicate to show in Search.</p></details><details class="faq-item"><summary>Should I use a canonical tag or a 301 redirect?</summary><p>Use a 301 redirect when the old URL won’t be used any more. Use a canonical tag for duplicates shoppers still need, such as filter, variant or parameter URLs. Google treats both as strong signals.</p></details><details class="faq-item"><summary>Should I block duplicate pages in robots.txt?</summary><p>Not for canonicalization. Google says not to use robots.txt for that, since blocked URLs can still be indexed without their content. For filter URLs that don’t need to appear in Search, though, robots.txt is the method Google recommends to reduce crawling.</p></details><details class="faq-item"><summary>What does “Duplicate, Google chose different canonical than user” mean?</summary><p>Google selected a different URL as canonical than the one you declared. Check that your internal links, sitemap and canonical tag all point to the same URL; when signals conflict, Google makes its own choice.</p></details></section>
+<aside class="art-cta"><h2>Let’s look at your duplicate pages together.</h2><p>The first consultation is free. We open your Search Console and your store’s filter structure together, and I show you clearly and honestly which URLs are flagged as duplicates and which page Google picked as canonical.</p><a class="btn btn-primary" href="/basvuru/">Book a free consultation <span class="arrow">→</span></a></aside>
+</div></article>
+<section class="art-more gutter"><div class="container art-wrap"><h2>Keep reading</h2><div class="rel-grid"><a class="rel-card" href="/en/blog/core-web-vitals-for-ecommerce/"><span class="post-tag seo">SEO</span><h3>Core Web Vitals: how to speed up an online store</h3><span class="rel-more">Read the article →</span></a><a class="rel-card" href="/en/blog/ikas-seo-settings/"><span class="post-tag seo">SEO</span><h3>ikas SEO settings: 7 things to check in your store</h3><span class="rel-more">Read the article →</span></a><a class="rel-card" href="/en/blog/seo-and-geo-checklist/"><span class="post-tag seo">SEO</span><h3>A 10-point checklist for SEO and GEO</h3><span class="rel-more">Read the article →</span></a></div><p class="back"><a href="/en/#blog">← All articles</a></p></div></section>
+</main>
+<footer class="gutter"><div class="container foot"><div class="foot-copy"><strong>Yusuf Aslan</strong> · Digital Marketing & Advertising <small>© 2026 — All rights reserved. · <a href="https://www.linkedin.com/in/yusuf-aslan-134075b1/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://instagram.com/yusufaslancom" target="_blank" rel="noopener">Instagram</a> · <a href="/en/privacy/">Privacy & cookies</a></small></div></div></footer>
+</div>
+<script src="/assets/motion.js?v=20261101m" defer></script>
+<script src="/assets/nudge.js?v=20261101m" defer></script>
+<script src="/assets/mbar.js?v=20261108a" defer></script>
+<script src="/assets/consent.js?v=20261108a" defer></script>
+</body>
+</html>
