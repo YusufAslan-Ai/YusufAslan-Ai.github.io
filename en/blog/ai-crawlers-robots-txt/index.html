@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var c;try{c=localStorage.getItem('ya_consent')}catch(e){}var g=c==='granted'?'granted':'denied';gtag('consent','default',{analytics_storage:g,ad_storage:g,ad_user_data:g,ad_personalization:g,functionality_storage:'granted',security_storage:'granted',wait_for_update:500});!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('consent',g==='granted'?'grant':'revoke');})();</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MX9SPPMS');</script>
+<!-- End Google Tag Manager -->
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI crawlers and robots.txt: which bots should you block? · Yusuf Aslan</title>
+<meta name="description" content="How to manage AI crawlers with robots.txt: what GPTBot, OAI-SearchBot, Google-Extended, PerplexityBot and ClaudeBot do, and the right setup for an online store.">
+<link rel="canonical" href="https://yusufaslann.com/en/blog/ai-crawlers-robots-txt/">
+<link rel="alternate" hreflang="tr" href="https://yusufaslann.com/blog/yapay-zeka-botlari-robots-txt/">
+<link rel="alternate" hreflang="en" href="https://yusufaslann.com/en/blog/ai-crawlers-robots-txt/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta property="og:type" content="article"><meta property="og:title" content="AI crawlers and robots.txt: which bots should you block?"><meta property="og:description" content="How to manage AI crawlers with robots.txt: what GPTBot, OAI-SearchBot, Google-Extended, PerplexityBot and ClaudeBot do, and the right setup for an online store."><meta property="og:url" content="https://yusufaslann.com/en/blog/ai-crawlers-robots-txt/"><meta property="og:site_name" content="Yusuf Aslan"><meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="tr_TR"><meta property="og:image" content="https://yusufaslann.com/assets/og/en-ai-crawlers-robots-txt.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="AI crawlers and robots.txt: which bots should you block?"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="AI crawlers and robots.txt: which bots should you block?"><meta name="twitter:description" content="How to manage AI crawlers with robots.txt: what GPTBot, OAI-SearchBot, Google-Extended, PerplexityBot and ClaudeBot do, and the right setup for an online store."><meta name="twitter:image" content="https://yusufaslann.com/assets/og/en-ai-crawlers-robots-txt.jpg">
+<link rel="stylesheet" href="/assets/site.css?v=20261108c">
+<link rel="stylesheet" href="/assets/motion.css">
+<style>.art-body .tbl-wrap{overflow-x:auto;margin:0 0 28px;-webkit-overflow-scrolling:touch}.art-body table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}.art-body th,.art-body td{text-align:left;padding:12px 14px;border-bottom:1px solid color-mix(in oklab,currentColor 18%,transparent);vertical-align:top}.art-body th{color:var(--fg);font-weight:700}.art-body td{color:var(--fg-dim)}.art-body p a:not(.kw),.art-body li a:not(.kw){color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}.art-body pre{overflow-x:auto;margin:0 0 28px;padding:16px 18px;border-radius:10px;background:color-mix(in oklab,currentColor 8%,transparent);font-size:13.5px;line-height:1.6;-webkit-overflow-scrolling:touch}.art-body pre code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}@media(max-width:480px){.art-body th,.art-body td{padding:10px 8px;font-size:14px}}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "AI crawlers and robots.txt: which bots should you block?", "description": "How to manage AI crawlers with robots.txt: what GPTBot, OAI-SearchBot, Google-Extended, PerplexityBot and ClaudeBot do, and the right setup for an online store.", "inLanguage": "en", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "mainEntityOfPage": "https://yusufaslann.com/en/blog/ai-crawlers-robots-txt/", "author": {"@type": "Person", "name": "Yusuf Aslan", "url": "https://yusufaslann.com/en/", "sameAs": ["https://www.linkedin.com/in/yusuf-aslan-134075b1/", "https://instagram.com/yusufaslancom"]}, "publisher": {"@type": "Person", "name": "Yusuf Aslan"}, "image": "https://yusufaslann.com/assets/og/en-ai-crawlers-robots-txt.jpg"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "If I block GPTBot, will I disappear from ChatGPT?", "acceptedAnswer": {"@type": "Answer", "text": "Not necessarily. OpenAI says GPTBot crawls for model training, while OAI-SearchBot is the bot that surfaces sites in ChatGPT search, and the settings are independent. To appear in ChatGPT search, allow OAI-SearchBot."}}, {"@type": "Question", "name": "Will blocking Google-Extended hurt my Google rankings?", "acceptedAnswer": {"@type": "Answer", "text": "No. Google says Google-Extended is not a ranking signal and doesn’t affect inclusion in Search. It only limits how your content is used to train and ground certain generative AI products."}}, {"@type": "Question", "name": "How do I keep my pages out of AI Overviews?", "acceptedAnswer": {"@type": "Answer", "text": "Google-Extended won’t do it. Google points to the nosnippet and max-snippet rules per page, noindex to remove a page from Search entirely, and a generative AI control in Search Console. For a store this usually means lost sales."}}, {"@type": "Question", "name": "How long does a robots.txt change take to apply?", "acceptedAnswer": {"@type": "Answer", "text": "Google generally caches robots.txt for up to 24 hours. OpenAI and Perplexity also say changes can take about 24 hours to reach their systems."}}, {"@type": "Question", "name": "Does robots.txt fully stop AI from visiting my site?", "acceptedAnswer": {"@type": "Answer", "text": "No. robots.txt is an instruction, not a security control. User-triggered fetchers such as ChatGPT-User and Perplexity-User may not follow it. Protect private pages with a login."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://yusufaslann.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://yusufaslann.com/en/#blog"}, {"@type": "ListItem", "position": 3, "name": "AI crawlers and robots.txt: which bots should you block?", "item": "https://yusufaslann.com/en/blog/ai-crawlers-robots-txt/"}]}</script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MX9SPPMS"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="ya art-page" lang="en">
+<header class="nav gutter"><div class="nav-inner container"><a href="/en/" class="brand" aria-label="Yusuf Aslan"><span class="brand-mark">YA</span><span class="brand-name"> Yusuf Aslan <span class="brand-sub">Digital Marketing & Advertising</span></span></a><nav class="nav-links" aria-label="Main menu"><a href="/en/#hakkimda">About</a><a href="/en/#yaklasim">Approach</a><a href="/en/#hizmetler">Services</a><a href="/en/#deneyim">Experience</a><a href="/en/#blog">Blog</a><a href="/blog/yapay-zeka-botlari-robots-txt/" class="nav-lang">TR</a><a href="/basvuru/" class="nav-cta">Apply</a></nav></div></header>
+<main>
+<section class="art-hero gutter geo"><div class="art-wm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M12 8.2l.9 2 2 .9-2 .9-.9 2-.9-2-2-.9 2-.9z"/></svg></div><div class="container art-wrap">
+<nav class="crumbs" aria-label="breadcrumb"><a href="/en/">Home</a><span>/</span><a href="/en/#blog">Blog</a><span>/</span><span>GEO</span></nav>
+<div class="art-badge geo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M12 8.2l.9 2 2 .9-2 .9-.9 2-.9-2-2-.9 2-.9z"/></svg></div>
+<span class="post-tag geo">GEO</span>
+<h1 class="art-title">AI crawlers and robots.txt: which bots should you block?</h1>
+<p class="art-meta">By <a href="/en/#hakkimda">Yusuf Aslan</a> · 7 min read · December 2026</p>
+</div></section>
+<article class="art-body gutter"><div class="container art-wrap">
+<p><strong>You can manage AI crawlers one by one in robots.txt, and you shouldn’t treat them all the same. If you allow the bots that ChatGPT, Perplexity and Claude use for search (OAI-SearchBot, PerplexityBot, Claude-SearchBot), you keep your chance of being cited in their answers. Blocking the bots that crawl for model training (GPTBot, ClaudeBot, Google-Extended) does not affect that search visibility.</strong> Below I explain what each bot does, the setup I recommend for an online store, and the mistake I see most often.</p>
+<p>Store owners ask me two opposite things. Some say “Don’t let AI use my content, block everything.” Others ask “Why don’t we show up in ChatGPT?” The answer to both usually sits in the same file: robots.txt. One wrong line can undo everything you’ve put into <a class="kw" href="/en/blog/what-is-geo/">GEO, the work of getting into AI answers</a>.</p>
+
+<h2>Why should AI crawlers be handled separately?</h2>
+<p>Because one company often runs several bots, each with a different job. In <a href="https://developers.openai.com/api/docs/bots" target="_blank" rel="noopener">its crawler documentation</a>, OpenAI says each setting is independent: blocking GPTBot signals that your content shouldn’t be used for training, while allowing OAI-SearchBot keeps you eligible for ChatGPT search. Perplexity and Anthropic split their bots the same way.</p>
+<p>So the real question isn’t “should I allow AI?” It’s two questions: “may my content be used to train models?” and “do I want to be cited in AI search?” You can answer them differently.</p>
+
+<h2>What does each AI crawler do?</h2>
+<p>I compiled this table from each company’s own documentation. For a store, the column that matters is what happens when you block it:</p>
+<div class="tbl-wrap"><table>
+<thead><tr><th>Bot</th><th>What it does</th><th>If you block it</th></tr></thead>
+<tbody>
+<tr><td>OAI-SearchBot (OpenAI)</td><td>Surfaces websites in ChatGPT’s search features</td><td>Lower chance of appearing in ChatGPT search answers; OpenAI recommends allowing it</td></tr>
+<tr><td>GPTBot (OpenAI)</td><td>Crawls content that may be used to train generative AI models</td><td>Signals your content shouldn’t be used for training; doesn’t change the search setting</td></tr>
+<tr><td>ChatGPT-User (OpenAI)</td><td>Visits pages when a user asks ChatGPT to; not an automatic crawler</td><td>Because a user triggers it, robots.txt rules may not apply</td></tr>
+<tr><td>Google-Extended (Google)</td><td>Limits use of your content to train and ground products such as Gemini</td><td>No effect on Google Search ranking or inclusion; doesn’t control AI Overviews</td></tr>
+<tr><td>PerplexityBot (Perplexity)</td><td>Surfaces and links websites in Perplexity search results; not used for model training</td><td>Lower chance of being cited in Perplexity answers</td></tr>
+<tr><td>Perplexity-User (Perplexity)</td><td>Fetches pages when a Perplexity user asks</td><td>Perplexity says this fetcher generally ignores robots.txt</td></tr>
+<tr><td>ClaudeBot (Anthropic)</td><td>Collects content that could contribute to model training</td><td>Your site’s future content is excluded from training data</td></tr>
+<tr><td>Claude-SearchBot and Claude-User (Anthropic)</td><td>Indexes content to improve search results; fetches your page to answer a user’s question</td><td>Your visibility in user-directed search on Claude may drop</td></tr>
+</tbody></table></div>
+<p>Sources: <a href="https://docs.perplexity.ai/docs/resources/perplexity-crawlers" target="_blank" rel="noopener">Perplexity’s crawler documentation</a>, <a href="https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler" target="_blank" rel="noopener">Anthropic’s crawler help article</a> and <a href="https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers" target="_blank" rel="noopener">Google’s list of common crawlers</a>. Google also notes that Google-Extended has no separate HTTP user agent; it’s a robots.txt token used purely as a control.</p>
+
+<h2>Is Google-Extended enough to stay out of AI Overviews?</h2>
+<p>No, and this is the most common mix-up. According to Google’s <a href="https://developers.google.com/search/docs/fundamentals/gen-ai-controls" target="_blank" rel="noopener">generative AI controls page</a>, Google-Extended limits how your content is used to train and ground certain commercial generative AI products, but it isn’t a ranking signal and doesn’t affect inclusion in Search. AI Overviews and AI Mode are part of Google Search.</p>
+<p>To keep a page from being a direct input for AI Overviews and AI Mode, Google points to the <code>nosnippet</code> and <code>max-snippet</code> rules, and <code>noindex</code> removes the page from Search entirely. The same page also describes a separate Search Console control that can exclude your site from generative AI features in Search. For a store that’s usually a bad trade: shoppers searching Google now see these answers constantly. If you’d rather be there, I covered what to do in <a class="kw" href="/en/blog/google-ai-mode-for-ecommerce/">getting your store ready for Google AI Mode</a>.</p>
+
+<h2>Which setup do I recommend for an online store?</h2>
+<p>My default is simple: <strong>allow the search bots; the training bots are your call.</strong> Blocking OAI-SearchBot, PerplexityBot and Claude-SearchBot lowers the odds that your store is the source when a shopper asks “where can I buy this?”. I explain how products get picked in those answers in my <a class="kw" href="/en/blog/chatgpt-shopping-for-online-stores/">guide to ChatGPT shopping for online stores</a>.</p>
+<p>For training bots, weigh both sides. If you sell on the strength of your own product photography, original guides or paid information, blocking GPTBot, ClaudeBot and Google-Extended can make sense. If your site is mostly product cards, prices and category pages, there’s little to gain; in that case I leave the defaults. Whatever you choose, choose it on purpose.</p>
+
+<h2>How do you add AI crawlers to robots.txt? 5 steps</h2>
+<ol>
+<li><strong>Open your current file.</strong> Go to yourdomain.com/robots.txt and note the rules your platform generates and whether anything mentions AI bots.</li>
+<li><strong>Write down a decision per bot.</strong> Use the table above to decide which bots get the whole site and which get nothing.</li>
+<li><strong>Add bot groups and repeat your general rules.</strong> Under Google’s <a href="https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec" target="_blank" rel="noopener">robots.txt specification</a>, only one group applies to a crawler: it follows the most specific group naming it and ignores <code>User-agent: *</code>. So if you open a group for a bot, copy the paths you keep closed, such as cart and account, into it.</li>
+<li><strong>Save it in your platform’s admin.</strong> Where you edit robots.txt differs between Shopify and other platforms; if you can’t find it, ask your platform’s support team.</li>
+<li><strong>Test and be patient.</strong> Google generally caches robots.txt for up to 24 hours, and OpenAI and Perplexity both say changes can take about 24 hours to reach their systems. After a few weeks, track the impact by <a class="kw" href="/en/blog/how-to-measure-ai-search-traffic/">measuring AI search traffic in GA4 and Search Console</a>.</li>
+</ol>
+<p>Here’s an example file that closes training bots and leaves search bots open (hypothetical store):</p>
+<pre><code>User-agent: *
+Disallow: /cart
+Disallow: /account
+
+# Bots that crawl for model training
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+Disallow: /
+
+# Bots that crawl for AI search
+User-agent: OAI-SearchBot
+User-agent: PerplexityBot
+User-agent: Claude-SearchBot
+Disallow: /cart
+Disallow: /account
+
+Sitemap: https://examplestore.com/sitemap.xml</code></pre>
+<p>Even without naming the search bots, they would follow the <code>User-agent: *</code> group. Listing them separately just keeps the closed paths in place if you later add a bot-specific rule. Anthropic also supports the non-standard <code>Crawl-delay</code> line for ClaudeBot; if your server is struggling, try that before blocking outright.</p>
+
+<h2>Does robots.txt stop AI completely?</h2>
+<p>No. robots.txt is an instruction for well-behaved bots, not a security control. User-triggered fetchers such as ChatGPT-User and Perplexity-User may not follow it. If a page must stay private, put it behind a login; listing it in robots.txt actually advertises the address.</p>
+<p>Another mix-up I see often: an <a class="kw" href="/en/blog/what-is-llms-txt/">llms.txt file</a> doesn’t replace robots.txt. llms.txt is a suggested summary of your site for AI; it neither grants nor restricts access. Access decisions always live in robots.txt.</p>
+<p>When I start with a new client, robots.txt is one of the first files I open. If you want your store’s AI visibility and technical SEO handled together, take a look at <a class="kw" href="/en/#hizmetler">my SEO, GEO and ad management services</a>.</p>
+<section class="art-faq" aria-labelledby="sss"><h2 id="sss">Frequently asked questions</h2><details class="faq-item"><summary>If I block GPTBot, will I disappear from ChatGPT?</summary><p>Not necessarily. OpenAI says GPTBot crawls for model training, while OAI-SearchBot is the bot that surfaces sites in ChatGPT search, and the settings are independent. To appear in ChatGPT search, allow OAI-SearchBot.</p></details><details class="faq-item"><summary>Will blocking Google-Extended hurt my Google rankings?</summary><p>No. Google says Google-Extended is not a ranking signal and doesn’t affect inclusion in Search. It only limits how your content is used to train and ground certain generative AI products.</p></details><details class="faq-item"><summary>How do I keep my pages out of AI Overviews?</summary><p>Google-Extended won’t do it. Google points to the nosnippet and max-snippet rules per page, noindex to remove a page from Search entirely, and a generative AI control in Search Console. For a store this usually means lost sales.</p></details><details class="faq-item"><summary>How long does a robots.txt change take to apply?</summary><p>Google generally caches robots.txt for up to 24 hours. OpenAI and Perplexity also say changes can take about 24 hours to reach their systems.</p></details><details class="faq-item"><summary>Does robots.txt fully stop AI from visiting my site?</summary><p>No. robots.txt is an instruction, not a security control. User-triggered fetchers such as ChatGPT-User and Perplexity-User may not follow it. Protect private pages with a login.</p></details></section>
+<aside class="art-cta"><h2>Is your store sending AI the right signals?</h2><p>The first consultation is free. We open your robots.txt, schema and content structure together and I show you clearly and honestly what’s holding you back in AI search.</p><a class="btn btn-primary" href="/basvuru/">Book a free consultation <span class="arrow">→</span></a></aside>
+</div></article>
+<section class="art-more gutter"><div class="container art-wrap"><h2>Keep reading</h2><div class="rel-grid"><a class="rel-card" href="/en/blog/seo-and-geo-checklist/"><span class="post-tag seo">SEO</span><h3>A 10-point checklist for SEO and GEO</h3><span class="rel-more">Read the article →</span></a><a class="rel-card" href="/en/blog/content-that-ai-will-quote/"><span class="post-tag geo">GEO</span><h3>How to write content that AI will quote</h3><span class="rel-more">Read the article →</span></a><a class="rel-card" href="/en/blog/how-to-use-google-search-console/"><span class="post-tag seo">SEO</span><h3>How to use Google Search Console for e-commerce</h3><span class="rel-more">Read the article →</span></a></div><p class="back"><a href="/en/#blog">← All articles</a></p></div></section>
+</main>
+<footer class="gutter"><div class="container foot"><div class="foot-copy"><strong>Yusuf Aslan</strong> · Digital Marketing & Advertising <small>© 2026 — All rights reserved. · <a href="https://www.linkedin.com/in/yusuf-aslan-134075b1/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://instagram.com/yusufaslancom" target="_blank" rel="noopener">Instagram</a> · <a href="/en/privacy/">Privacy & cookies</a></small></div></div></footer>
+</div>
+<script src="/assets/motion.js?v=20261101m" defer></script>
+<script src="/assets/nudge.js?v=20261101m" defer></script>
+<script src="/assets/mbar.js?v=20261108a" defer></script>
+<script src="/assets/consent.js?v=20261108a" defer></script>
+</body>
+</html>

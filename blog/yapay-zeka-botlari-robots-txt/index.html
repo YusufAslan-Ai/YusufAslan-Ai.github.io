@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var c;try{c=localStorage.getItem('ya_consent')}catch(e){}var g=c==='granted'?'granted':'denied';gtag('consent','default',{analytics_storage:g,ad_storage:g,ad_user_data:g,ad_personalization:g,functionality_storage:'granted',security_storage:'granted',wait_for_update:500});!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('consent',g==='granted'?'grant':'revoke');})();</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MX9SPPMS');</script>
+<!-- End Google Tag Manager -->
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yapay zekâ botları ve robots.txt: Hangisini engellemeli? · Yusuf Aslan</title>
+<meta name="description" content="Yapay zekâ botları robots.txt ile nasıl yönetilir? GPTBot, OAI-SearchBot, Google-Extended ve PerplexityBot için e-ticarete uygun ayarı adım adım anlattım.">
+<link rel="canonical" href="https://yusufaslann.com/blog/yapay-zeka-botlari-robots-txt/">
+<link rel="alternate" hreflang="tr" href="https://yusufaslann.com/blog/yapay-zeka-botlari-robots-txt/">
+<link rel="alternate" hreflang="en" href="https://yusufaslann.com/en/blog/ai-crawlers-robots-txt/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta property="og:type" content="article"><meta property="og:title" content="Yapay zekâ botları ve robots.txt: Hangisini engellemeli?"><meta property="og:description" content="Yapay zekâ botları robots.txt ile nasıl yönetilir? GPTBot, OAI-SearchBot, Google-Extended ve PerplexityBot için e-ticarete uygun ayarı adım adım anlattım."><meta property="og:url" content="https://yusufaslann.com/blog/yapay-zeka-botlari-robots-txt/"><meta property="og:site_name" content="Yusuf Aslan"><meta property="og:locale" content="tr_TR"><meta property="og:locale:alternate" content="en_US"><meta property="og:image" content="https://yusufaslann.com/assets/og/yapay-zeka-botlari-robots-txt.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Yapay zekâ botları ve robots.txt: Hangisini engellemeli?"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Yapay zekâ botları ve robots.txt: Hangisini engellemeli?"><meta name="twitter:description" content="Yapay zekâ botları robots.txt ile nasıl yönetilir? GPTBot, OAI-SearchBot, Google-Extended ve PerplexityBot için e-ticarete uygun ayarı adım adım anlattım."><meta name="twitter:image" content="https://yusufaslann.com/assets/og/yapay-zeka-botlari-robots-txt.jpg">
+<link rel="stylesheet" href="/assets/site.css?v=20261108c">
+<link rel="stylesheet" href="/assets/motion.css">
+<style>.art-body .tbl-wrap{overflow-x:auto;margin:0 0 28px;-webkit-overflow-scrolling:touch}.art-body table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}.art-body th,.art-body td{text-align:left;padding:12px 14px;border-bottom:1px solid color-mix(in oklab,currentColor 18%,transparent);vertical-align:top}.art-body th{color:var(--fg);font-weight:700}.art-body td{color:var(--fg-dim)}.art-body p a:not(.kw),.art-body li a:not(.kw){color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}.art-body pre{overflow-x:auto;margin:0 0 28px;padding:16px 18px;border-radius:10px;background:color-mix(in oklab,currentColor 8%,transparent);font-size:13.5px;line-height:1.6;-webkit-overflow-scrolling:touch}.art-body pre code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}@media(max-width:480px){.art-body th,.art-body td{padding:10px 8px;font-size:14px}}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Yapay zekâ botları ve robots.txt: Hangisini engellemeli?", "description": "Yapay zekâ botları robots.txt ile nasıl yönetilir? GPTBot, OAI-SearchBot, Google-Extended ve PerplexityBot için e-ticarete uygun ayarı adım adım anlattım.", "inLanguage": "tr", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "mainEntityOfPage": "https://yusufaslann.com/blog/yapay-zeka-botlari-robots-txt/", "author": {"@type": "Person", "name": "Yusuf Aslan", "url": "https://yusufaslann.com/", "sameAs": ["https://www.linkedin.com/in/yusuf-aslan-134075b1/", "https://instagram.com/yusufaslancom"]}, "publisher": {"@type": "Person", "name": "Yusuf Aslan"}, "image": "https://yusufaslann.com/assets/og/yapay-zeka-botlari-robots-txt.jpg"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "tr", "mainEntity": [{"@type": "Question", "name": "GPTBot’u engellersem ChatGPT’de görünmez miyim?", "acceptedAnswer": {"@type": "Answer", "text": "Görünmeye devam edebilirsin. OpenAI’a göre GPTBot model eğitimi için tarar; ChatGPT aramasında siteleri gösteren bot ise OAI-SearchBot’tur ve ayarlar birbirinden bağımsızdır. ChatGPT aramasında görünmek için OAI-SearchBot’a izin vermen gerekir."}}, {"@type": "Question", "name": "Google-Extended’ı engellemek Google sıralamamı düşürür mü?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Google’a göre Google-Extended Arama’da sıralama sinyali değildir ve sitenin Arama’ya dahil olmasını etkilemez. Yalnızca içeriğinin bazı üretken yapay zekâ ürünlerinde eğitim ve cevap besleme için kullanılmasını sınırlar."}}, {"@type": "Question", "name": "AI Bakışı’nda görünmek istemiyorsam ne yapmalıyım?", "acceptedAnswer": {"@type": "Answer", "text": "Google-Extended bunun için yeterli değil. Google, sayfa bazında nosnippet ve max-snippet kurallarını, sayfayı aramadan tamamen çıkarmak için noindex’i ve Search Console’daki üretken yapay zekâ kontrolünü gösteriyor. Bir mağaza için bu çoğu zaman satış kaybı demektir."}}, {"@type": "Question", "name": "robots.txt değişikliği ne zaman etkili olur?", "acceptedAnswer": {"@type": "Answer", "text": "Google robots.txt dosyasını genelde 24 saate kadar önbellekte tutar. OpenAI ve Perplexity de değişikliklerin sistemlerine yansımasının yaklaşık 24 saat sürebileceğini belirtiyor."}}, {"@type": "Question", "name": "robots.txt yapay zekânın sitemi ziyaret etmesini tamamen engeller mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. robots.txt bir talimattır, güvenlik önlemi değildir. ChatGPT-User ve Perplexity-User gibi kullanıcı isteğiyle çalışan getiriciler bu kurallara uymayabilir. Gizli sayfaları şifreyle korumalısın."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Ana sayfa", "item": "https://yusufaslann.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://yusufaslann.com/#blog"}, {"@type": "ListItem", "position": 3, "name": "Yapay zekâ botları ve robots.txt: Hangisini engellemeli?", "item": "https://yusufaslann.com/blog/yapay-zeka-botlari-robots-txt/"}]}</script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MX9SPPMS"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="ya art-page" lang="tr">
+<header class="nav gutter"><div class="nav-inner container"><a href="/" class="brand" aria-label="Yusuf Aslan"><span class="brand-mark">YA</span><span class="brand-name"> Yusuf Aslan <span class="brand-sub">Dijital Pazarlama & Reklam</span></span></a><nav class="nav-links" aria-label="Ana menü"><a href="/#hakkimda">Hakkımda</a><a href="/#yaklasim">Yaklaşım</a><a href="/#hizmetler">Hizmetler</a><a href="/#deneyim">Deneyim</a><a href="/#blog">Blog</a><a href="/araclar/">Araçlar</a><a href="/en/blog/ai-crawlers-robots-txt/" class="nav-lang">EN</a><a href="/basvuru/" class="nav-cta">Başvur</a></nav></div></header>
+<main>
+<section class="art-hero gutter geo"><div class="art-wm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M12 8.2l.9 2 2 .9-2 .9-.9 2-.9-2-2-.9 2-.9z"/></svg></div><div class="container art-wrap">
+<nav class="crumbs" aria-label="breadcrumb"><a href="/">Ana sayfa</a><span>/</span><a href="/#blog">Blog</a><span>/</span><span>GEO</span></nav>
+<div class="art-badge geo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M12 8.2l.9 2 2 .9-2 .9-.9 2-.9-2-2-.9 2-.9z"/></svg></div>
+<span class="post-tag geo">GEO</span>
+<h1 class="art-title">Yapay zekâ botları ve robots.txt: Hangisini engellemeli?</h1>
+<p class="art-meta">Yazar <a href="/#hakkimda">Yusuf Aslan</a> · 7 dk okuma · Aralık 2026</p>
+</div></section>
+<article class="art-body gutter"><div class="container art-wrap">
+<p><strong>Yapay zekâ botlarını robots.txt ile tek tek yönetebilirsin ve hepsini aynı kefeye koymamalısın. ChatGPT, Perplexity ve Claude’un arama için tarayan botlarına (OAI-SearchBot, PerplexityBot, Claude-SearchBot) izin verirsen bu asistanların cevaplarında kaynak olarak görünme şansın sürer. Model eğitimi için tarayan botları (GPTBot, ClaudeBot, Google-Extended) engellemek ise arama görünürlüğünü etkilemez.</strong> Aşağıda hangi botun ne yaptığını, e-ticaret sitesi için hangi ayarı önerdiğimi ve en sık gördüğüm hatayı anlatıyorum.</p>
+<p>Son dönemde mağaza sahiplerinden iki zıt istek duyuyorum. Bir kısmı “İçeriğimi yapay zekâ kullanmasın, hepsini engelle” diyor, bir kısmı ise “ChatGPT’de neden çıkmıyoruz?” diye soruyor. Çoğu zaman ikisinin cevabı aynı dosyada: robots.txt. Yanlış satır, yıllardır yaptığın <a class="kw" href="/blog/geo-nedir/">GEO yani yapay zekâ cevaplarında görünme çalışmasını</a> tek hamlede boşa çıkarabilir.</p>
+
+<h2>Yapay zekâ botları neden ayrı ayrı ele alınmalı?</h2>
+<p>Çünkü aynı şirketin birden fazla botu var ve her biri farklı bir iş yapıyor. OpenAI, <a href="https://developers.openai.com/api/docs/bots" target="_blank" rel="noopener">tarayıcılarını anlattığı dokümanda</a> her ayarın diğerlerinden bağımsız olduğunu söylüyor: GPTBot’u engellemek içeriğinin eğitimde kullanılmamasını isterken OAI-SearchBot’a izin vermek ChatGPT aramasında görünmeye devam etmeni sağlıyor. Perplexity ve Anthropic de botlarını aynı mantıkla ayırıyor.</p>
+<p>Yani soru “yapay zekâya izin vereyim mi?” değil; “içeriğim model eğitiminde kullanılsın mı?” ve “yapay zekâ aramalarında kaynak olarak görünmek istiyor muyum?” sorularıdır. İkisine ayrı cevap verebilirsin.</p>
+
+<h2>Hangi yapay zekâ botu ne işe yarar?</h2>
+<p>Aşağıdaki tabloyu her şirketin kendi resmî dokümanından derledim. E-ticaret için önemli olan sütun, engellersen ne olacağı:</p>
+<div class="tbl-wrap"><table>
+<thead><tr><th>Bot</th><th>Ne yapar?</th><th>Engellersen ne olur?</th></tr></thead>
+<tbody>
+<tr><td>OAI-SearchBot (OpenAI)</td><td>ChatGPT’nin arama özelliklerinde siteleri gösterir</td><td>ChatGPT arama cevaplarında görünme şansın düşer; OpenAI bu bota izin vermeyi öneriyor</td></tr>
+<tr><td>GPTBot (OpenAI)</td><td>Üretken yapay zekâ modellerinin eğitiminde kullanılabilecek içeriği tarar</td><td>İçeriğinin eğitimde kullanılmamasını istediğini bildirirsin; arama ayarını etkilemez</td></tr>
+<tr><td>ChatGPT-User (OpenAI)</td><td>Kullanıcı ChatGPT’de bir işlem istediğinde sayfayı ziyaret eder; otomatik tarama yapmaz</td><td>Ziyaret kullanıcı isteğiyle yapıldığı için robots.txt kuralları uygulanmayabilir</td></tr>
+<tr><td>Google-Extended (Google)</td><td>İçeriğinin Gemini gibi ürünlerin eğitiminde ve cevaplarını beslemede (grounding) kullanılmasını sınırlar</td><td>Google Arama’daki sıralamanı ve dizine eklenmeni etkilemez; AI Bakışı’nı da kontrol etmez</td></tr>
+<tr><td>PerplexityBot (Perplexity)</td><td>Perplexity arama sonuçlarında siteleri gösterir ve linkler; model eğitimi için kullanılmaz</td><td>Perplexity cevaplarında kaynak olarak görünme şansın düşer</td></tr>
+<tr><td>Perplexity-User (Perplexity)</td><td>Perplexity’de kullanıcının isteğiyle sayfa getirir</td><td>Perplexity’ye göre bu getirici robots.txt kurallarını genellikle yok sayar</td></tr>
+<tr><td>ClaudeBot (Anthropic)</td><td>Model eğitimine katkı sağlayabilecek içeriği toplar</td><td>Sitenin gelecekteki içeriği eğitim verisinin dışında tutulur</td></tr>
+<tr><td>Claude-SearchBot ve Claude-User (Anthropic)</td><td>Arama sonuçlarının kalitesi için içeriği dizine ekler; kullanıcı sorusuna cevap verirken sayfanı getirir</td><td>Claude’daki kullanıcı aramalarında görünürlüğün azalabilir</td></tr>
+</tbody></table></div>
+<p>Kaynaklar: <a href="https://docs.perplexity.ai/docs/resources/perplexity-crawlers" target="_blank" rel="noopener">Perplexity’nin tarayıcı dokümanı</a>, <a href="https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler" target="_blank" rel="noopener">Anthropic’in tarayıcı yardım sayfası</a> ve <a href="https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers" target="_blank" rel="noopener">Google’ın ortak tarayıcılar listesi</a>. Google, Google-Extended’ın ayrı bir HTTP kullanıcı aracısı olmadığını, yalnızca robots.txt’de kontrol amacıyla kullanılan bir belirteç olduğunu da not ediyor.</p>
+
+<h2>Google AI Bakışı’ndan çıkmak için Google-Extended yeter mi?</h2>
+<p>Hayır, bu en sık karıştırılan nokta. Google’ın <a href="https://developers.google.com/search/docs/fundamentals/gen-ai-controls" target="_blank" rel="noopener">üretken yapay zekâ kontrolleri sayfasına</a> göre Google-Extended, içeriğinin Google’ın bazı ticari üretken yapay zekâ ürünlerinde eğitim ve cevap besleme için kullanılmasını sınırlar; ama Arama’da sıralama sinyali değildir ve sitenin Arama’ya dahil olmasını etkilemez. AI Bakışı ve AI Modu ise Google Arama’nın parçası.</p>
+<p>Bir sayfanın AI Bakışı ve AI Modu’na doğrudan girdi olmasını istemiyorsan Google <code>nosnippet</code> ve <code>max-snippet</code> kurallarını gösteriyor; sayfayı aramadan tamamen çıkarmak için de <code>noindex</code> var. Aynı sayfa, Search Console’a eklenen ve siteni Arama’daki üretken yapay zekâ özelliklerinden çıkarmaya yarayan ayrı bir kontrolden de bahsediyor. Ama bir mağaza için bu genelde kötü bir fikir: Google’da ürün arayan müşteri artık sık sık bu cevaplarla karşılaşıyor. Tersine, orada görünmek için yapılacakları <a class="kw" href="/blog/google-ai-modu-eticaret/">Google AI Modu’nda e-ticaret sitesinin görünürlüğü</a> yazısında topladım.</p>
+
+<h2>E-ticaret sitesi için hangi ayarı öneriyorum?</h2>
+<p>Benim varsayılan önerim net: <strong>arama botlarına izin ver, eğitim botlarına karar senin.</strong> OAI-SearchBot, PerplexityBot ve Claude-SearchBot’u engellemek, müşterinin “şu ürünü nereden alırım?” sorusuna verilen cevapta mağazanın kaynak olma ihtimalini azaltır. Ürünlerinin bu cevaplarda nasıl seçildiğini <a class="kw" href="/blog/chatgpt-alisveris/">ChatGPT alışverişte ürünlerin nasıl göründüğünü</a> anlattığım rehberde detaylı ele aldım.</p>
+<p>Eğitim botları için iki tarafı da tartmak gerekiyor. Kendi çektiğin ürün fotoğrafları, özgün rehber içerikleri ya da ücretli bilgi satıyorsan GPTBot, ClaudeBot ve Google-Extended’ı engellemek mantıklı olabilir. Sitende çoğunlukla ürün kartları, fiyatlar ve kategori sayfaları varsa engellemenin sana kazandıracağı pek bir şey yok; ben bu durumda varsayılan ayarı bırakıyorum. Hangisini seçersen seç, kararı bilerek ver.</p>
+
+<h2>robots.txt’ye yapay zekâ botları nasıl eklenir? 5 adım</h2>
+<ol>
+<li><strong>Mevcut dosyanı aç.</strong> Tarayıcıda alanadin.com/robots.txt adresine git. Altyapının otomatik oluşturduğu kuralları ve yapay zekâ botlarına dair bir satır olup olmadığını not et.</li>
+<li><strong>Her bot için kararını yaz.</strong> Yukarıdaki tabloya bakarak hangi botun tüm siteye, hangisinin hiçbir yere erişmeyeceğini belirle.</li>
+<li><strong>Bot gruplarını ekle ve genel kuralları tekrarla.</strong> Google’ın <a href="https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec" target="_blank" rel="noopener">robots.txt şartnamesine</a> göre bir tarayıcı için yalnızca bir grup geçerlidir: tarayıcı kendi adını taşıyan en özel grubu uygular ve <code>User-agent: *</code> grubunu yok sayar. Yani bir bota özel grup açtıysan sepet, hesap gibi kapalı tutmak istediğin yolları o gruba da yazmalısın.</li>
+<li><strong>Altyapının panelinden kaydet.</strong> Shopify, ikas ve diğer altyapılarda robots.txt düzenleme yeri farklı; panelde bulamazsan altyapının destek ekibine sor. Shopify kullanıyorsan diğer temel ayarları <a class="kw" href="/blog/shopify-seo-ayarlari/">Shopify SEO ayarları kontrol listesinde</a> bulabilirsin.</li>
+<li><strong>Test et ve sabırlı ol.</strong> Google robots.txt dosyasını genelde 24 saate kadar önbellekte tutuyor; OpenAI ve Perplexity de değişikliklerin sistemlerine yansımasının yaklaşık 24 saat sürebileceğini söylüyor. Birkaç hafta sonra etkisini <a class="kw" href="/blog/yapay-zeka-trafigi-nasil-olculur/">yapay zekâ trafiğini GA4 ve Search Console ile ölçerek</a> takip et.</li>
+</ol>
+<p>Eğitim botlarını kapatıp arama botlarını açık bırakan örnek bir dosya şöyle görünür (varsayımsal mağaza):</p>
+<pre><code>User-agent: *
+Disallow: /sepet
+Disallow: /hesabim
+
+# Model eğitimi için tarayan botlar
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+Disallow: /
+
+# Yapay zekâ aramaları için tarayan botlar
+User-agent: OAI-SearchBot
+User-agent: PerplexityBot
+User-agent: Claude-SearchBot
+Disallow: /sepet
+Disallow: /hesabim
+
+Sitemap: https://ornekmagaza.com/sitemap.xml</code></pre>
+<p>Arama botlarını hiç yazmasaydın da <code>User-agent: *</code> grubunu izleyeceklerdi. Ayrı yazmanın tek sebebi, ileride bunlara özel bir kural eklediğinde kapalı yolları unutmamak. Anthropic ayrıca ClaudeBot için standart dışı <code>Crawl-delay</code> satırını desteklediğini belirtiyor; sunucun yoruluyorsa engellemek yerine bunu deneyebilirsin.</p>
+
+<h2>robots.txt yapay zekâyı tamamen durdurur mu?</h2>
+<p>Hayır. robots.txt bir güvenlik önlemi değil, iyi niyetli botlara verilen bir talimattır. Tablodaki ChatGPT-User ve Perplexity-User gibi kullanıcı isteğiyle çalışan getiriciler bu kurallara uymayabilir. Gizli kalması gereken bir sayfa varsa onu şifreyle koru; robots.txt’ye yazmak o adresi herkese duyurmak anlamına da gelir.</p>
+<p>Bir de şu karışıklığı sık görüyorum: <a class="kw" href="/blog/llms-txt-nedir/">llms.txt dosyası</a> robots.txt’nin yerini tutmaz. llms.txt yapay zekâya siteni özetlemeye çalışan bir öneri dosyası; erişim izni vermez ya da kısıtlamaz. Erişim kararı her zaman robots.txt’de verilir.</p>
+<p>Benim rutinim basit: yeni bir müşteriyle çalışmaya başladığımda ilk baktığım dosyalardan biri robots.txt. Mağazanın yapay zekâ aramalarında görünmesini ve teknik SEO’sunu birlikte ele almak istersen <a class="kw" href="/#hizmetler">SEO, GEO ve reklam yönetimi hizmetlerime</a> göz atabilirsin.</p>
+<section class="art-faq" aria-labelledby="sss"><h2 id="sss">Sık sorulan sorular</h2><details class="faq-item"><summary>GPTBot’u engellersem ChatGPT’de görünmez miyim?</summary><p>Görünmeye devam edebilirsin. OpenAI’a göre GPTBot model eğitimi için tarar; ChatGPT aramasında siteleri gösteren bot ise OAI-SearchBot’tur ve ayarlar birbirinden bağımsızdır. ChatGPT aramasında görünmek için OAI-SearchBot’a izin vermen gerekir.</p></details><details class="faq-item"><summary>Google-Extended’ı engellemek Google sıralamamı düşürür mü?</summary><p>Hayır. Google’a göre Google-Extended Arama’da sıralama sinyali değildir ve sitenin Arama’ya dahil olmasını etkilemez. Yalnızca içeriğinin bazı üretken yapay zekâ ürünlerinde eğitim ve cevap besleme için kullanılmasını sınırlar.</p></details><details class="faq-item"><summary>AI Bakışı’nda görünmek istemiyorsam ne yapmalıyım?</summary><p>Google-Extended bunun için yeterli değil. Google, sayfa bazında nosnippet ve max-snippet kurallarını, sayfayı aramadan tamamen çıkarmak için noindex’i ve Search Console’daki üretken yapay zekâ kontrolünü gösteriyor. Bir mağaza için bu çoğu zaman satış kaybı demektir.</p></details><details class="faq-item"><summary>robots.txt değişikliği ne zaman etkili olur?</summary><p>Google robots.txt dosyasını genelde 24 saate kadar önbellekte tutar. OpenAI ve Perplexity de değişikliklerin sistemlerine yansımasının yaklaşık 24 saat sürebileceğini belirtiyor.</p></details><details class="faq-item"><summary>robots.txt yapay zekânın sitemi ziyaret etmesini tamamen engeller mi?</summary><p>Hayır. robots.txt bir talimattır, güvenlik önlemi değildir. ChatGPT-User ve Perplexity-User gibi kullanıcı isteğiyle çalışan getiriciler bu kurallara uymayabilir. Gizli sayfaları şifreyle korumalısın.</p></details></section>
+<aside class="art-cta"><h2>Mağazan yapay zekâya doğru sinyali veriyor mu?</h2><p>İlk görüşme ücretsiz. robots.txt, schema ve içerik yapını birlikte açıp yapay zekâ aramalarında seni neyin geride tuttuğunu açık ve dürüst biçimde gösteririm.</p><a class="btn btn-primary" href="/basvuru/">Ücretsiz görüşme planla <span class="arrow">→</span></a></aside>
+</div></article>
+<section class="art-more gutter"><div class="container art-wrap"><h2>Bunları da oku</h2><div class="rel-grid"><a class="rel-card" href="/blog/seo-ve-geo-kontrol-listesi/"><span class="post-tag seo">SEO</span><h3>SEO ve GEO için 10 maddelik kontrol listesi</h3><span class="rel-more">Yazıyı oku →</span></a><a class="rel-card" href="/blog/yapay-zekanin-alintilayacagi-icerik/"><span class="post-tag geo">GEO</span><h3>Yapay zekânın alıntılayacağı içerik nasıl yazılır?</h3><span class="rel-more">Yazıyı oku →</span></a><a class="rel-card" href="/blog/google-search-console-nasil-kullanilir/"><span class="post-tag seo">SEO</span><h3>Google Search Console nasıl kullanılır? E-ticaret rehberi</h3><span class="rel-more">Yazıyı oku →</span></a></div><p class="back"><a href="/#blog">← Tüm yazılar</a></p></div></section>
+</main>
+<footer class="gutter"><div class="container foot"><div class="foot-copy"><strong>Yusuf Aslan</strong> · Dijital Pazarlama & Reklam <small>© 2026 — Tüm hakları saklıdır. · <a href="https://www.linkedin.com/in/yusuf-aslan-134075b1/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://instagram.com/yusufaslancom" target="_blank" rel="noopener">Instagram</a> · <a href="/araclar/">Ücretsiz araçlar</a> · <a href="/gizlilik/">Gizlilik ve çerezler</a></small></div></div></footer>
+</div>
+<script src="/assets/motion.js?v=20261101m" defer></script>
+<script src="/assets/nudge.js?v=20261101m" defer></script>
+<script src="/assets/mbar.js?v=20261108a" defer></script>
+<script src="/assets/consent.js?v=20261108a" defer></script>
+</body>
+</html>
