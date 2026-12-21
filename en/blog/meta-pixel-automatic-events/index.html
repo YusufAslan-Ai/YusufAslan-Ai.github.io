@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var c;try{c=localStorage.getItem('ya_consent')}catch(e){}var g=c==='granted'?'granted':'denied';gtag('consent','default',{analytics_storage:g,ad_storage:g,ad_user_data:g,ad_personalization:g,functionality_storage:'granted',security_storage:'granted',wait_for_update:500});!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('consent',g==='granted'?'grant':'revoke');})();</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MX9SPPMS');</script>
+<!-- End Google Tag Manager -->
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meta Pixel automatic events: should you turn them off? · Yusuf Aslan</title>
+<meta name="description" content="Meta Pixel automatic events can switch on by themselves after a 30-day notice. See what they do, how they can skew reports and how to turn them off.">
+<link rel="canonical" href="https://yusufaslann.com/en/blog/meta-pixel-automatic-events/">
+<link rel="alternate" hreflang="en" href="https://yusufaslann.com/en/blog/meta-pixel-automatic-events/">
+<link rel="alternate" hreflang="tr" href="https://yusufaslann.com/blog/meta-pixel-otomatik-olaylar/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta property="og:type" content="article"><meta property="og:title" content="Meta Pixel automatic events: should you turn them off?"><meta property="og:description" content="Meta Pixel automatic events can switch on by themselves after a 30-day notice. See what they do, how they can skew reports and how to turn them off."><meta property="og:url" content="https://yusufaslann.com/en/blog/meta-pixel-automatic-events/"><meta property="og:site_name" content="Yusuf Aslan"><meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="tr_TR"><meta property="og:image" content="https://yusufaslann.com/assets/og/en-meta-pixel-automatic-events.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Meta Pixel automatic events: should you turn them off?"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Meta Pixel automatic events: should you turn them off?"><meta name="twitter:description" content="Meta Pixel automatic events can switch on by themselves after a 30-day notice. See what they do, how they can skew reports and how to turn them off."><meta name="twitter:image" content="https://yusufaslann.com/assets/og/en-meta-pixel-automatic-events.jpg">
+<link rel="stylesheet" href="/assets/site.css?v=20261108c">
+<link rel="stylesheet" href="/assets/motion.css">
+<style>.art-body .tbl-wrap{overflow-x:auto;margin:0 0 28px;-webkit-overflow-scrolling:touch}.art-body table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}.art-body th,.art-body td{text-align:left;padding:12px 14px;border-bottom:1px solid color-mix(in oklab,currentColor 18%,transparent);vertical-align:top}.art-body th{color:var(--fg);font-weight:700}.art-body td{color:var(--fg-dim)}.art-body p a:not(.kw),.art-body li a:not(.kw){color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}@media(max-width:480px){.art-body th,.art-body td{padding:10px 8px;font-size:14px}}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Meta Pixel automatic events: should you turn them off?", "description": "Meta Pixel automatic events can switch on by themselves after a 30-day notice. See what they do, how they can skew reports and how to turn them off.", "inLanguage": "en", "datePublished": "2026-12-21", "dateModified": "2026-12-21", "mainEntityOfPage": "https://yusufaslann.com/en/blog/meta-pixel-automatic-events/", "author": {"@type": "Person", "name": "Yusuf Aslan", "url": "https://yusufaslann.com/", "sameAs": ["https://www.linkedin.com/in/yusuf-aslan-134075b1/", "https://instagram.com/yusufaslancom"]}, "publisher": {"@type": "Person", "name": "Yusuf Aslan"}, "image": "https://yusufaslann.com/assets/og/en-meta-pixel-automatic-events.jpg"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "What are Meta Pixel automatic events?", "acceptedAnswer": {"@type": "Answer", "text": "They are standard events Meta adds to your pixel by using AI to interpret clicks and page activity on your site, with no extra code from you. Purchases, registrations and searches can be added this way."}}, {"@type": "Question", "name": "How do I turn off Meta automatic events?", "acceptedAnswer": {"@type": "Answer", "text": "In Events Manager, select your pixel, open Settings and turn off Automatic events under Event setup. Then delete any events that were already added, under Manage events."}}, {"@type": "Question", "name": "Does turning the setting off delete events already added?", "acceptedAnswer": {"@type": "Answer", "text": "No. It only stops new events from being added. Events added earlier keep reporting until you delete them yourself."}}, {"@type": "Question", "name": "Are automatic purchase events enough to measure ROAS?", "acceptedAnswer": {"@type": "Answer", "text": "No. Automatically added purchase events carry no value or currency. For ROAS you need your own Purchase event that sends both."}}, {"@type": "Question", "name": "Do I need to act if I didn’t get a notice?", "acceptedAnswer": {"@type": "Answer", "text": "Nothing urgent; not every pixel gets one. Still, check once in Events Manager whether the setting is on. For pixels created on or after August 3, 2026 it is on by default."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://yusufaslann.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://yusufaslann.com/en/#blog"}, {"@type": "ListItem", "position": 3, "name": "Meta Pixel automatic events: should you turn them off?", "item": "https://yusufaslann.com/en/blog/meta-pixel-automatic-events/"}]}</script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MX9SPPMS"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<div class="ya art-page" lang="en">
+<header class="nav gutter"><div class="nav-inner container"><a href="/en/" class="brand" aria-label="Yusuf Aslan"><span class="brand-mark">YA</span><span class="brand-name"> Yusuf Aslan <span class="brand-sub">Digital Marketing & Advertising</span></span></a><nav class="nav-links" aria-label="Main menu"><a href="/en/#hakkimda">About</a><a href="/en/#yaklasim">Approach</a><a href="/en/#hizmetler">Services</a><a href="/en/#deneyim">Experience</a><a href="/en/#blog">Blog</a><a href="/blog/meta-pixel-otomatik-olaylar/" class="nav-lang">TR</a><a href="/basvuru/" class="nav-cta">Apply</a></nav></div></header>
+<main>
+<section class="art-hero gutter meta"><div class="art-wm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M5 16l4-5 4 3 6-8"/><path d="M15 6h4v4"/></svg></div><div class="container art-wrap">
+<nav class="crumbs" aria-label="breadcrumb"><a href="/en/">Home</a><span>/</span><a href="/en/#blog">Blog</a><span>/</span><span>Meta</span></nav>
+<div class="art-badge meta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M5 16l4-5 4 3 6-8"/><path d="M15 6h4v4"/></svg></div>
+<span class="post-tag meta">META</span>
+<h1 class="art-title">Meta Pixel automatic events: should you turn them off?</h1>
+<p class="art-meta">By <a href="/en/#hakkimda">Yusuf Aslan</a> · 6 min read · December 2026</p>
+</div></section>
+<article class="art-body gutter"><div class="container art-wrap">
+<p><strong>Meta Pixel automatic events are standard events, such as purchases, registrations or searches, that Meta’s AI adds to your pixel by interpreting clicks and page activity on your site. If your Pixel and Conversions API setup already works, turning the setting off is the safer choice. If you only have the base Pixel code, you can leave it on and review every event it adds. On some older pixels, it switches on after a 30-day notice unless you opt out.</strong> Here is how to read that notice, where the setting lives and what it can do to your reports.</p>
+
+<h2>What exactly are Meta Pixel automatic events?</h2>
+<p>Normally you tell Meta about a purchase by adding event code to your site: the customer pays, and the Pixel sends a Purchase event. <a href="https://www.facebook.com/business/help/1292598407460746" target="_blank" rel="noopener">Meta’s help page</a> describes automatic events as actions your pixel receives without any additional code from you. In other words, the system decides which click counts as an order or a sign-up.</p>
+<p>Which events get added? In <a href="https://www.jonloomer.com/should-you-turn-off-meta-automatic-events/" target="_blank" rel="noopener">Jon Loomer’s review from December 15, 2026</a>, his own account was offered 13 standard events, including ViewContent, CompleteRegistration and Search. He notes that you can’t send parameters with them or customize them.</p>
+
+<h2>Are automatic events on for your pixel?</h2>
+<p>That depends on when the pixel was created and whether you received a notice. As of December 2026, published reviews describe it like this:</p>
+<div class="tbl-wrap"><table>
+<thead><tr><th>Your situation</th><th>What happens</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><td>Pixel created on or after August 3, 2026</td><td>The setting is on by default</td><td>Check the added events now</td></tr>
+<tr><td>Older pixel, notice received</td><td>It turns on after 30 days unless you opt out</td><td>Decide before the date in the notice</td></tr>
+<tr><td>Older pixel, no notice</td><td>The setting is normally off</td><td>Look at the setting once anyway</td></tr>
+<tr><td>Setting on, new event found</td><td>It goes live if you don’t review it within 7 days</td><td>Don’t skip the email; review the event</td></tr>
+</tbody></table></div>
+<p>The August 3 cut-off comes from <a href="https://learn.itvanilla.com/meta-pixel-automatic-events-upgrade/" target="_blank" rel="noopener">IT Vanilla’s guide</a>; the 30-day notice and 7-day review come from <a href="https://www.lucidmedia.co.nz/blog/meta-automatic-events-what-to-check/" target="_blank" rel="noopener">Lucid Media’s article</a>. Keep the two periods apart: 30 days applies to the setting itself, 7 days to each new event. Not every pixel gets a notice. For your own deadline, trust the date shown in Events Manager.</p>
+
+<h2>How can automatic events distort your reports?</h2>
+<h3>Can the same action be counted twice?</h3>
+<p>It’s a real risk. Lucid Media writes that when you and Meta both report the same action, deduplication is designed to keep yours. Loomer, however, found that the registration and search events suggested for his account would have been duplicates, because he fires his on page load or URL rather than on a button. So check your own setup instead of assuming the safeguard covers it.</p>
+<p>The rule is clearer for events you set up yourself. According to <a href="https://developers.facebook.com/documentation/ads-commerce/conversions-api/deduplicate-pixel-and-server-events" target="_blank" rel="noopener">Meta’s deduplication documentation</a>, when a Pixel event and a server event share the same name and event ID, the second one arriving within 48 hours is discarded. If you don’t have that in place yet, start with your <a class="kw" href="/en/blog/pixel-and-conversions-api/">Pixel and Conversions API setup</a>.</p>
+<h3>Why does the purchase value go missing?</h3>
+<p>In <a href="https://developers.facebook.com/documentation/meta-pixel/reference" target="_blank" rel="noopener">Meta’s Pixel reference</a>, currency and value are required for a Purchase event. Automatically added purchases carry neither, according to <a href="https://adsuploader.com/blog/meta-ads-updates" target="_blank" rel="noopener">Ads Uploader’s December roundup</a>. ROAS is calculated from those values, so if an automatic event is your only purchase signal, you can’t see how much revenue your ads brought in.</p>
+<p>A simple example with hypothetical numbers: you spend 10,000 TL and get 40 real orders worth 750 TL each. Your cost per purchase is 250 TL and your ROAS is 3. If the system mistakes a button for a purchase and adds 10 events with no value, the report shows 50 purchases. Cost per purchase appears to fall to 200 TL, yet ROAS is still 3 and your revenue hasn’t moved. If purchases rise while ROAS stands still, look here first. Also check which period your numbers cover in your <a class="kw" href="/en/blog/meta-attribution-window/">Meta attribution window setting</a>.</p>
+<h3>Are your audiences affected too?</h3>
+<p>Yes, if your website audiences are built from these events. A purchase event fired by mistake puts someone who never bought into your buyers list, and you then exclude them from your ads. If you rely on <a class="kw" href="/en/blog/meta-retargeting-guide/">Meta retargeting audiences</a>, don’t put this check off.</p>
+
+<h2>How do you turn automatic events off?</h2>
+<p>Menu names can vary slightly by account. Follow this order:</p>
+<ol>
+<li><strong>Open Events Manager.</strong> Under Datasets, pick the pixel connected to your store. The setting works per pixel, so repeat this for each one.</li>
+<li><strong>Go to the Settings tab.</strong> Find “Automatic events” under “Event setup”.</li>
+<li><strong>Look at what was already added.</strong> The “Added” tab under “Manage events” lists the events Meta created for you. Note any you don’t recognize.</li>
+<li><strong>Turn the setting off.</strong> If you received a notice, you can also choose “Opt out” there.</li>
+<li><strong>Delete the added events.</strong> This is the easiest step to miss. According to <a href="https://camcloai.substack.com/p/check-your-meta-pixel-for-automatic" target="_blank" rel="noopener">Kush A’s checklist</a>, turning the setting off only stops new ones; events added earlier keep reporting until you delete them.</li>
+<li><strong>Place a test order.</strong> Confirm that the Purchase event arrives once, with the right amount and currency.</li>
+</ol>
+<p>There is a middle route too: Loomer shows that “Event controls” lets you block specific event types only.</p>
+
+<h2>Should you turn them off or leave them on?</h2>
+<p>My recommendation depends on your setup:</p>
+<ul>
+<li><strong>Turn them off</strong> if your events come from your store platform’s Meta integration, Google Tag Manager or the Conversions API. You already have the right signal; a second layer of guesses only adds uncertainty.</li>
+<li><strong>Leave them on, with supervision,</strong> if your site has only the base Pixel code and no technical help is coming soon. A reviewed signal beats no signal, but treat it as temporary.</li>
+<li><strong>Review them right away</strong> if your ad sets optimize for purchase value. Events with no value are no use there.</li>
+</ul>
+<p>Loomer is also leaning toward turning the setting off because he sets up his events carefully, while noting it may help site owners who aren’t technical.</p>
+
+<h2>What should you watch afterwards?</h2>
+<p>Once a week for two weeks, write down the purchases Meta reports next to the real orders in your store panel. They will never match exactly; what matters is whether the gap suddenly widens. Note the day you made the change, or a month from now you’ll blame your ads for the break in the chart. If you also advertise on Google, run the same check on your <a class="kw" href="/en/blog/correct-conversion-tracking-for-google-ads/">Google Ads conversion tracking</a>.</p>
+<p>Don’t scale spend until this is done. The <a class="kw" href="/en/blog/3-numbers-before-raising-your-ad-budget/">3 numbers to check before raising your ad budget</a> make a good filter. If you’d like to sort out your pixel, events and campaign structure together, take a look at my <a class="kw" href="/en/#hizmetler">Meta ads management service</a>.</p>
+<section class="art-faq" aria-labelledby="sss"><h2 id="sss">Frequently asked questions</h2><details class="faq-item"><summary>What are Meta Pixel automatic events?</summary><p>They are standard events Meta adds to your pixel by using AI to interpret clicks and page activity on your site, with no extra code from you. Purchases, registrations and searches can be added this way.</p></details><details class="faq-item"><summary>How do I turn off Meta automatic events?</summary><p>In Events Manager, select your pixel, open Settings and turn off Automatic events under Event setup. Then delete any events that were already added, under Manage events.</p></details><details class="faq-item"><summary>Does turning the setting off delete events already added?</summary><p>No. It only stops new events from being added. Events added earlier keep reporting until you delete them yourself.</p></details><details class="faq-item"><summary>Are automatic purchase events enough to measure ROAS?</summary><p>No. Automatically added purchase events carry no value or currency. For ROAS you need your own Purchase event that sends both.</p></details><details class="faq-item"><summary>Do I need to act if I didn’t get a notice?</summary><p>Nothing urgent; not every pixel gets one. Still, check once in Events Manager whether the setting is on. For pixels created on or after August 3, 2026 it is on by default.</p></details></section>
+<aside class="art-cta"><h2>Let’s check your pixel and events together.</h2><p>The first consultation is free. We open Events Manager together and I explain clearly and honestly which events arrive correctly, which are duplicates and what to fix first.</p><a class="btn btn-primary" href="/basvuru/">Book a free consultation <span class="arrow">→</span></a></aside>
+</div></article>
+<section class="art-more gutter"><div class="container art-wrap"><h2>Keep reading</h2><div class="rel-grid"><a class="rel-card" href="/en/blog/meta-catalog-ads-setup/"><span class="post-tag meta">META</span><h3>How to set up Meta catalog ads: a 6-step guide</h3><span class="rel-more">Read the article →</span></a><a class="rel-card" href="/en/blog/meta-learning-phase/"><span class="post-tag meta">META</span><h3>Meta learning phase: how to fix “Learning limited”</h3><span class="rel-more">Read the article →</span></a><a class="rel-card" href="/en/blog/which-metrics-to-read-in-an-ad-report/"><span class="post-tag meta">META</span><h3>Which metrics to read in an ad report</h3><span class="rel-more">Read the article →</span></a></div><p class="back"><a href="/en/#blog">← All articles</a></p></div></section>
+</main>
+<footer class="gutter"><div class="container foot"><div class="foot-copy"><strong>Yusuf Aslan</strong> · Digital Marketing & Advertising <small>© 2026 — All rights reserved. · <a href="https://www.linkedin.com/in/yusuf-aslan-134075b1/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://instagram.com/yusufaslancom" target="_blank" rel="noopener">Instagram</a> · <a href="/en/privacy/">Privacy & cookies</a></small></div></div></footer>
+</div>
+<script src="/assets/motion.js?v=20261101m" defer></script>
+<script src="/assets/nudge.js?v=20261101m" defer></script>
+<script src="/assets/mbar.js?v=20261108a" defer></script>
+<script src="/assets/consent.js?v=20261108a" defer></script>
+</body>
+</html>
