@@ -2,6 +2,14 @@
  "username": "yusufaslancom",
  "posts": [
   {
+   "id": "17984801760159725",
+   "url": "https://www.instagram.com/reel/Dhi6eleR9Pc/",
+   "image": "/assets/instagram/17984801760159725.jpg",
+   "type": "reel",
+   "alt": "Reklam paneli ilk açıldığında göz korkutuyor. Hedef, kitle, bütçe, metin…",
+   "date": "2026-12-29T20:17:02+0000"
+  },
+  {
    "id": "18132422878842519",
    "url": "https://www.instagram.com/p/Dfl5gnNjcpO/",
    "image": "/assets/instagram/18132422878842519.jpg",
@@ -40,14 +48,6 @@
    "type": "reel",
    "alt": "Reklamın tıklanıyor ama satış gelmiyor mu? 🤔 Sorun reklamda olmayabilir.",
    "date": "2026-10-31T16:32:44+0000"
-  },
-  {
-   "id": "18119739718771160",
-   "url": "https://www.instagram.com/p/DfHACFEEVh9/",
-   "image": "/assets/instagram/18119739718771160.jpg",
-   "type": "carousel",
-   "alt": "Reklama para harcıyorsun ama satış gelmiyor mu? 👀",
-   "date": "2026-10-30T07:02:56+0000"
   }
  ]
 }
