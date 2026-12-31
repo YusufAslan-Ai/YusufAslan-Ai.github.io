@@ -2,6 +2,14 @@
  "username": "yusufaslancom",
  "posts": [
   {
+   "id": "18123498637803234",
+   "url": "https://www.instagram.com/reel/DhkT1HZRc_T/",
+   "image": "/assets/instagram/18123498637803234.jpg",
+   "type": "reel",
+   "alt": "Ciro yüksek görünebilir. Asıl soru şu: komisyon, kargo ve maliyetten sonra elinde ne kalıyor?",
+   "date": "2026-12-30T09:16:49+0000"
+  },
+  {
    "id": "17984801760159725",
    "url": "https://www.instagram.com/reel/Dhi6eleR9Pc/",
    "image": "/assets/instagram/17984801760159725.jpg",
@@ -40,14 +48,6 @@
    "type": "carousel",
    "alt": "Kasım kampanyalarına girmeden önce mağazanı bu 7 maddeyle kontrol et 👇",
    "date": "2026-11-04T07:01:59+0000"
-  },
-  {
-   "id": "18170543182470416",
-   "url": "https://www.instagram.com/reel/DfKl56zgVhF/",
-   "image": "/assets/instagram/18170543182470416.jpg",
-   "type": "reel",
-   "alt": "Reklamın tıklanıyor ama satış gelmiyor mu? 🤔 Sorun reklamda olmayabilir.",
-   "date": "2026-10-31T16:32:44+0000"
   }
  ]
 }
